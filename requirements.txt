@@ -1,0 +1,29 @@
+# AI Meeting Assistant (resolved on Python 3.12)
+# Also needs FFmpeg installed on the system (not a pip package).
+
+# UI
+streamlit~=1.69
+
+# YouTube audio download (keep this one up to date, YouTube changes often)
+yt-dlp[default]>=2026.12.12
+
+# Local transcription and Hindi-to-English translation
+openai-whisper==20250625
+torch~=2.16
+
+# LangChain (LCEL) and Mistral
+langchain-core~=1.9
+langchain-mistralai~=1.2
+langchain-text-splitters~=1.2
+
+# RAG: vector store and embeddings
+langchain-chroma~=1.2
+chromadb~=1.5
+langchain-huggingface~=1.3
+sentence-transformers~=6.3
+
+# PDF export (TXT export needs no package)
+fpdf2~=2.9
+
+# Loads MISTRAL_API_KEY from .env
+python-dotenv~=1.2
