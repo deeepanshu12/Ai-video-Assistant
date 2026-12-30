@@ -49,3 +49,6 @@ Thumbs.db
 *.tmp
 
 .env
+.env
+.env.*
+!.env.example
