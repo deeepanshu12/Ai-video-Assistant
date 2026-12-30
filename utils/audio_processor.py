@@ -26,7 +26,7 @@ def download_youtube_audio(url: str) -> str:
 
     return os.path.splitext(downloaded_path)[0] + ".wav"
 
-print(download_youtube_audio("https://www.youtube.com/watch?v=cd-Eb0XIdsg"))
+# print(download_youtube_audio("https://www.youtube.com/watch?v=cd-Eb0XIdsg"))
     
 def convert_to_wav(input_path: str, output_path: str) -> None:
 
